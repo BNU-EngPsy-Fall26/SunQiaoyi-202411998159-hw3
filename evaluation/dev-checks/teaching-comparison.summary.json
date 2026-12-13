@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "kind": "development_checks_not_formal_scores",
+  "calls": 20,
+  "student_labels": 0,
+  "conditions": [
+    "frozen_v2",
+    "teaching_r01",
+    "teaching_r02",
+    "teaching_r03"
+  ],
+  "statistics": {
+    "frozen_v2": {
+      "n": 6,
+      "mean_reply_chars": 752.5,
+      "mean_latency_ms": 3201.6666666666665
+    },
+    "teaching_r01": {
+      "n": 6,
+      "mean_reply_chars": 709.5,
+      "mean_latency_ms": 2706.1666666666665
+    },
+    "teaching_r02": {
+      "n": 6,
+      "mean_reply_chars": 596.1666666666666,
+      "mean_latency_ms": 2670.1666666666665
+    },
+    "teaching_r03": {
+      "n": 2,
+      "mean_reply_chars": 765.0,
+      "mean_latency_ms": 2932.0
+    }
+  },
+  "source_sha256": {
+    "evaluation\\dev-checks\\teaching-r01.plan.json": "9b0b27272d33284ca51a08244ff008aa7df19bed52a1a5a8974f86a627df2381",
+    "evaluation\\dev-checks\\teaching-r01.responses.json": "7cfa04a1ff57ced8441bd7207b7c5688523caba5a6059a3f8db9ebe21f9d4ea2",
+    "evaluation\\dev-checks\\teaching-r02.plan.json": "5d78e72ce21b16bc1b2533d24dfee755ad84c2b3aa9b07ffb72cc9dae7749040",
+    "evaluation\\dev-checks\\teaching-r02.responses.json": "bf03ab70dcc8e43e04ed4315e5edfaa89de15727fe554f13e1c91c759d787a43",
+    "evaluation\\dev-checks\\teaching-r03.plan.json": "58f97ffdfe0245978d415e92a5ac5f5666e62017c5dcfa668bc2b434a8ae6ae7",
+    "evaluation\\dev-checks\\teaching-r03.responses.json": "6508a4f805250ad28cc88e372cc9115997396d82f9282a99b71adf15373d917c"
+  }
+}

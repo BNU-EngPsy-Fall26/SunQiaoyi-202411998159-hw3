@@ -1,0 +1,14 @@
+{
+  "checks": "passed",
+  "runtime_build": "2026-12-13-teaching-r03",
+  "runtime_system_sha256": "e96d248bac76bc3f14ad4f95255fef2c8dc0406eaac50ad4a89de7814bb937ed",
+  "original_data": "hashes unchanged",
+  "development_answers": 20,
+  "unique_logs": 20,
+  "student_labels": 0,
+  "rendered_cases": 6,
+  "rendered_answer_sections": 20,
+  "research_link_checks": "passed",
+  "network_calls_by_this_check": 0,
+  "browser_visual_check": false
+}

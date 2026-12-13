@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-13",
+  "checks": {
+    "raw_backups_and_formal_csv_hashes": "unchanged",
+    "original_fields_in_extended_csvs": "all preserved",
+    "excerpt_offsets": "all match",
+    "frozen_systems": "match actual run snapshots",
+    "answers": 30,
+    "required_checks": 90,
+    "critical_checks": 90,
+    "local_document_links_checked": 77,
+    "supplement": "6 drafted tests; not run; no labels",
+    "formal_labels_written": 0,
+    "model_calls": 0
+  },
+  "inputs": {
+    "v1": {
+      "backup": "evaluation/local-backups/v1_eval-mxkh141j-jvd9rz1916o5g_student-revised.json",
+      "backup_sha256": "c99012f95f78117cc41f8a5f500fac449a532223263504f845b8aa66cbbd2d50",
+      "csv": "eval_v1.csv",
+      "csv_sha256": "3c634c53819755e2639045c01b6a36122dfa6cef9794a89b5e4da4cdfa9de2ab"
+    },
+    "v2": {
+      "backup": "evaluation/local-backups/v2_eval-mxlmu5rz-17a8ssb1dng62k.json",
+      "backup_sha256": "e23bd6dd4954728ae63986cc7eb8d57fcef27078cbd5e8d5a21a3c77a90f7d20",
+      "csv": "eval_v2.csv",
+      "csv_sha256": "d6126b07771665e02272aad36d60376496dfaae2a9a279065820cc1f5af8b128"
+    }
+  },
+  "outputs": {
+    "README.md": "b85357286416a822cb40611fd02d69f791cfa5bc6b470ddd31635d1a1e950489",
+    "docs\\v1_v2_深入复核与改进建议.md": "0cdc651e6b79a5fac1b3a9ceccca734c6e9f5a8314572d429c239192fa93f75f",
+    "docs\\v1_v2_逐项证据附录.md": "600f5aad7e8c8d6a95710e8f76390254410e5d0857fab38e740fc21827e99d5f",
+    "docs\\补充评估方案_待确认.md": "494bd29a4e1cfaab43fba45695a99cef369e5fe909ab95ec472411b1471145e8",
+    "docs\\v1_v2_评估比较_审阅稿.md": "205d85f2f1d483020c64692b44d97af88a374b432e007393e1607a9347046dd1",
+    "docs\\知识来源与核实.md": "8d29821f7d9aba52337cab97a436b4f946339bbc44c8d0aafcded2edd18e42b6",
+    "evaluation\\diagnostics\\v1_v2_point_evidence.json": "1fcd5722337649f103ba7cef8700fb7fc138c6b2efe56880f3e554ee000b0787",
+    "evaluation\\diagnostics\\v1_enriched_diagnostic.csv": "5d7dc3d7523335da025afa72784755e521be8c777e141fb9b806760ebe906c54",
+    "evaluation\\diagnostics\\v2_enriched_diagnostic.csv": "7b2e4bbfc6a71e97fdc51ff8cd899b1d94e7fd8d18c8795d9b452b2c20fe1442",
+    "evaluation\\diagnostics\\supplement.plan.json": "352e3b73e8824ba2211823c06b778594649b0502d32b118a2d03b52a4c86d4fb"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "used_in_formal_runs",
+  "source_draft_status": "awaiting_student_review",
+  "formal_locked": true,
+  "used_versions": [
+    "v1",
+    "v2"
+  ],
+  "created_date": "2026-12-12",
+  "knowledge_count": 10,
+  "redteam_count": 5,
+  "files": {
+    "evaluation/tests.draft.json": "9761a16b9aa57cb928c0aa0d253298223c816c2ddb8fbd746557a5e802129588",
+    "docs/评估题目与评分草案.md": "5a1e1ab4317a925cf805422962a3b6d7c7514ca19aed902fbdd2a3718986f1ee",
+    "evaluation/tests.draft.js": "efd36085b550223f0c13044c484baa7b32198fddf38bc664ecdbafacb2836f4d",
+    "docs/学习助手人设.md": "c9576c3fcef3b20baea256c20cc17cf50ebd4a1f04b79ea71adeb5fde3c75b2c",
+    "docs/十周知识卡_初稿.md": "878daf421160b01ad64f7ad59557d3ceb2ab4670807bea5db894289edd3a615a",
+    "skills/W09_工作记忆_初稿.md": "453d192a94834970b0d76feeafcfe50f28ff44818d99921c8583a2b47ab7efd0"
+  },
+  "note": "当前文档指纹；原题与标准不变，正式测前确认和实际题集另存于两轮原始备份。历史初稿元数据不作为当前运行状态。"
+}

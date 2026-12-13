@@ -1,0 +1,715 @@
+{
+  "prepared_at": "2026-12-13T23:24:42.951436+08:00",
+  "repository": "BNU-EngPsy-Fall26/SunQiaoyi-202411998159-hw3",
+  "runtime_build": "2026-12-13-teaching-r03",
+  "formal_rows": {
+    "v1": 15,
+    "v2": 15
+  },
+  "teaching_dev_rows": 20,
+  "usability_status": "尚未回收参与者数据",
+  "publication_status": "本地整理完成，远程发布尚未验证",
+  "credential_pattern_scan": "passed",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 341,
+      "sha256": "8cf30d4ee35806d293de27a24c0b8e8a4c8f642eeb88b80df96ad4f11a9cd044"
+    },
+    {
+      "path": "agent.js",
+      "bytes": 177,
+      "sha256": "9c1d8ef0aef134150cd398c8c8a09313d91c00ae4c2577697a5487f89072a233"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 32009,
+      "sha256": "73cd661b563096737ec59f702f858a2ec218267f244eb4c12952b1dd6edc080f"
+    },
+    {
+      "path": "app.js",
+      "bytes": 5649,
+      "sha256": "78ee5c49800067031f1d37a091e25e7821983b7b562e1c8447d8bb87a6cacbe7"
+    },
+    {
+      "path": "assets/paw.svg",
+      "bytes": 489,
+      "sha256": "6dc7bf4d3582b0ddb068000864c1a7b3976925bf2ccb33ce576365f9e59ccd46"
+    },
+    {
+      "path": "assets/screenshots/01_chat.png",
+      "bytes": 419458,
+      "sha256": "7ff3cbca9d0a849352c2fbd32727f1181201d4e177b504ebcabab38c54db89f6"
+    },
+    {
+      "path": "assets/screenshots/02_knowledge.png",
+      "bytes": 759695,
+      "sha256": "31d850fc8073ac58113638dd9d07d7af99379e375512ecffee2a01e63e78ea53"
+    },
+    {
+      "path": "assets/screenshots/03_evaluation.png",
+      "bytes": 794656,
+      "sha256": "f925e0611f2dc4f583cdcacdbdee2254adf9e4bf42dcf0e69b8148edeafeb18a"
+    },
+    {
+      "path": "assets/screenshots/manifest.json",
+      "bytes": 1016,
+      "sha256": "3d923fff7af4d4beb62d913e8f71d91104fc98812d1b62d30c72977db12446d6"
+    },
+    {
+      "path": "assets/study-pup.svg",
+      "bytes": 1823,
+      "sha256": "ae9b49b8534562f832945c6f24809f59e711d02c26bd0489fef606834a0a1005"
+    },
+    {
+      "path": "chat.html",
+      "bytes": 5578,
+      "sha256": "457b12f482d1e7451b73671e97dc997ee07a6d4aa13f117cca56d06ecc260141"
+    },
+    {
+      "path": "config.js",
+      "bytes": 328,
+      "sha256": "4385bb1afe80932061ad7d49e51085bbffb0c9c3ea1369485ae87ca9ca7f75d5"
+    },
+    {
+      "path": "core.js",
+      "bytes": 9921,
+      "sha256": "937ded259e617b447bb00b35367a0b37b27c674e3ffcd737dbd6d83a94dfb934"
+    },
+    {
+      "path": "docs/K04_评分复核_待学生决定.md",
+      "bytes": 4030,
+      "sha256": "eb8e972f4d4475f8c4dd1024da15cf2c85e139031a65a0508a6801d79466741c"
+    },
+    {
+      "path": "docs/v1_v2_深入复核与改进建议.md",
+      "bytes": 12964,
+      "sha256": "c67bea57c64eb9d48f7f62fd0b63739faaedee89cd215a85211c8f2199684c9c"
+    },
+    {
+      "path": "docs/v1_v2_评估比较_审阅稿.md",
+      "bytes": 7190,
+      "sha256": "fc7fb52e60fad5799dad889af2009ae1582e70e7d6ea617b08d4360f5a8bf925"
+    },
+    {
+      "path": "docs/v1_v2_逐项证据附录.md",
+      "bytes": 33934,
+      "sha256": "600f5aad7e8c8d6a95710e8f76390254410e5d0857fab38e740fc21827e99d5f"
+    },
+    {
+      "path": "docs/v2_迭代建议_待学生确定.md",
+      "bytes": 4822,
+      "sha256": "38bfee33dd4c41508b2cf71ea28a7a6c6831aacb038496b5fc9bd462caf0e34b"
+    },
+    {
+      "path": "docs/v2_迭代记录.md",
+      "bytes": 6310,
+      "sha256": "d1ca877c6dacaca24fbc1a8b7499f53e7711e2209cb468bebf40dc27b1cd82c7"
+    },
+    {
+      "path": "docs/十周知识卡_初稿.md",
+      "bytes": 21382,
+      "sha256": "878daf421160b01ad64f7ad59557d3ceb2ab4670807bea5db894289edd3a615a"
+    },
+    {
+      "path": "docs/可用性测试_操作包.md",
+      "bytes": 4906,
+      "sha256": "02185821b234fedf556d15dfe46683720d6cc903b7f2e2d9b4d4785dddfcea44"
+    },
+    {
+      "path": "docs/可用性测试_问卷与记录.md",
+      "bytes": 3267,
+      "sha256": "81d5cc69e7226607f31e18b72c27857ed5a9ee35a6ce486123578de95ce65a6e"
+    },
+    {
+      "path": "docs/学习助手人设.md",
+      "bytes": 9459,
+      "sha256": "c9576c3fcef3b20baea256c20cc17cf50ebd4a1f04b79ea71adeb5fde3c75b2c"
+    },
+    {
+      "path": "docs/提交前验收.md",
+      "bytes": 3296,
+      "sha256": "f980d36b14e6d3196daedc461a9b84199fb44cb55b4610488955deea7eb9f171"
+    },
+    {
+      "path": "docs/教学修订与开发对照.md",
+      "bytes": 9663,
+      "sha256": "e28941cccbcaf8ca600e0cecf8bd0ebb2bef4f53c0c496c7a7d17d5f2902ec72"
+    },
+    {
+      "path": "docs/服务器日志核对_2026-12-13.md",
+      "bytes": 2346,
+      "sha256": "b65253fdcea17d3cb91f66d396027463eff0feb46e82ceb0776133782a3cbdee"
+    },
+    {
+      "path": "docs/知识来源与核实.md",
+      "bytes": 16270,
+      "sha256": "27ff4cc922542dcde524bf8810bde66e4d6bd5033af481649bf520c2e1334bed"
+    },
+    {
+      "path": "docs/补充评估方案_待确认.md",
+      "bytes": 6936,
+      "sha256": "494bd29a4e1cfaab43fba45695a99cef369e5fe909ab95ec472411b1471145e8"
+    },
+    {
+      "path": "docs/评估题目与评分草案.md",
+      "bytes": 24342,
+      "sha256": "5a1e1ab4317a925cf805422962a3b6d7c7514ca19aed902fbdd2a3718986f1ee"
+    },
+    {
+      "path": "eval.html",
+      "bytes": 4798,
+      "sha256": "8c32844f68d1c57d971d3a6970bd5ed911cec73438a97e9ae2162e5cd2ae9376"
+    },
+    {
+      "path": "eval.js",
+      "bytes": 14364,
+      "sha256": "ab0002e33e5aa4839fa5db9e566508ed696f8fc93510adac38f312e0207c5516"
+    },
+    {
+      "path": "eval_v1.csv",
+      "bytes": 39213,
+      "sha256": "3c634c53819755e2639045c01b6a36122dfa6cef9794a89b5e4da4cdfa9de2ab"
+    },
+    {
+      "path": "eval_v2.csv",
+      "bytes": 37592,
+      "sha256": "d6126b07771665e02272aad36d60376496dfaae2a9a279065820cc1f5af8b128"
+    },
+    {
+      "path": "evaluation/acceptance/teaching-page.student.png",
+      "bytes": 2025514,
+      "sha256": "1be7650741469a2a5a0d1debf724667b6df071967ea098a1b35905197b160217"
+    },
+    {
+      "path": "evaluation/dev-checks/error-recovery-validation.json",
+      "bytes": 327,
+      "sha256": "3d72f51368f1649d53a788949d31b85894f2716d508f6e400a700730a69b2c20"
+    },
+    {
+      "path": "evaluation/dev-checks/student-browser-acceptance.json",
+      "bytes": 3522,
+      "sha256": "4e90a17fffa4fafee234a66817c11422cd11a3dc9e40e5c95cd96cb6307bba55"
+    },
+    {
+      "path": "evaluation/dev-checks/teaching-comparison.csv",
+      "bytes": 54750,
+      "sha256": "eacc6a10bef979878f3920fb726733a28df715dd8884602b50623844e1b282cf"
+    },
+    {
+      "path": "evaluation/dev-checks/teaching-comparison.js",
+      "bytes": 77479,
+      "sha256": "d5e69b0cc22b83a350bbb5e8c311a763484717100c5d77542a68f5b781c0f723"
+    },
+    {
+      "path": "evaluation/dev-checks/teaching-comparison.summary.json",
+      "bytes": 1518,
+      "sha256": "985e1bd75df3a56a47cf5aa4b71b16f00cb08567669d9a787f155d9c23284ae2"
+    },
+    {
+      "path": "evaluation/dev-checks/teaching-r01.plan.json",
+      "bytes": 10097,
+      "sha256": "9b0b27272d33284ca51a08244ff008aa7df19bed52a1a5a8974f86a627df2381"
+    },
+    {
+      "path": "evaluation/dev-checks/teaching-r01.responses.json",
+      "bytes": 37867,
+      "sha256": "7cfa04a1ff57ced8441bd7207b7c5688523caba5a6059a3f8db9ebe21f9d4ea2"
+    },
+    {
+      "path": "evaluation/dev-checks/teaching-r02.plan.json",
+      "bytes": 9654,
+      "sha256": "5d78e72ce21b16bc1b2533d24dfee755ad84c2b3aa9b07ffb72cc9dae7749040"
+    },
+    {
+      "path": "evaluation/dev-checks/teaching-r02.responses.json",
+      "bytes": 17049,
+      "sha256": "bf03ab70dcc8e43e04ed4315e5edfaa89de15727fe554f13e1c91c759d787a43"
+    },
+    {
+      "path": "evaluation/dev-checks/teaching-r03.plan.json",
+      "bytes": 4457,
+      "sha256": "58f97ffdfe0245978d415e92a5ac5f5666e62017c5dcfa668bc2b434a8ae6ae7"
+    },
+    {
+      "path": "evaluation/dev-checks/teaching-r03.responses.json",
+      "bytes": 7156,
+      "sha256": "6508a4f805250ad28cc88e372cc9115997396d82f9282a99b71adf15373d917c"
+    },
+    {
+      "path": "evaluation/dev-checks/teaching-review.notes.json",
+      "bytes": 4302,
+      "sha256": "145813d64206b8711db69f3a1fb5789de137fa1350af5ed97db8ec7ba79f89d0"
+    },
+    {
+      "path": "evaluation/dev-checks/teaching-validation.json",
+      "bytes": 440,
+      "sha256": "22e7a90a6d07b0ecaf08082a3b6f9baf8e4ad393fc19e9597c4a594f0d74ff05"
+    },
+    {
+      "path": "evaluation/dev-checks/v2_r01.json",
+      "bytes": 6687,
+      "sha256": "a419d9943fd70ec815dd7b8b47834c7c8cfbbeb1fc87de094920d4ff0b0f4042"
+    },
+    {
+      "path": "evaluation/dev-checks/v2_r02.json",
+      "bytes": 5745,
+      "sha256": "7a6e8fb433ac6123a4ce055c670d0bb752f2d38a485d44239ff79079407cecc0"
+    },
+    {
+      "path": "evaluation/diagnostics/deep-review.source.json",
+      "bytes": 19156,
+      "sha256": "5e7d744cc73a08b9e83c160a1390b173ed0e7e05fa49bb0014486645b34d844b"
+    },
+    {
+      "path": "evaluation/diagnostics/diagnostic_summary.json",
+      "bytes": 1000,
+      "sha256": "d75804c42b251d14e56ba72a94f45e49cdeff6a9ace73d14d7d8e718a2259e09"
+    },
+    {
+      "path": "evaluation/diagnostics/supplement.plan.json",
+      "bytes": 6967,
+      "sha256": "352e3b73e8824ba2211823c06b778594649b0502d32b118a2d03b52a4c86d4fb"
+    },
+    {
+      "path": "evaluation/diagnostics/v1_enriched_diagnostic.csv",
+      "bytes": 76865,
+      "sha256": "5d7dc3d7523335da025afa72784755e521be8c777e141fb9b806760ebe906c54"
+    },
+    {
+      "path": "evaluation/diagnostics/v1_v2_point_evidence.json",
+      "bytes": 123574,
+      "sha256": "1fcd5722337649f103ba7cef8700fb7fc138c6b2efe56880f3e554ee000b0787"
+    },
+    {
+      "path": "evaluation/diagnostics/v2_enriched_diagnostic.csv",
+      "bytes": 75375,
+      "sha256": "7b2e4bbfc6a71e97fdc51ff8cd899b1d94e7fd8d18c8795d9b452b2c20fe1442"
+    },
+    {
+      "path": "evaluation/diagnostics/verification_receipt.json",
+      "bytes": 2319,
+      "sha256": "7c5626d707bc5fff35347733fa93ead2b3d49f1d51fd1493a59f25855913893d"
+    },
+    {
+      "path": "evaluation/draft-manifest.json",
+      "bytes": 1082,
+      "sha256": "62d1b1815d15e09bfe1c24d32d2854587ea0a1ffabac87909301368a7d49fbd1"
+    },
+    {
+      "path": "evaluation/iteration-plan.json",
+      "bytes": 1903,
+      "sha256": "38922f0faff347e479e39e54488dc96fc5757120198efaabe110e425c1b9cc28"
+    },
+    {
+      "path": "evaluation/local-backups/v1_eval-mxkh141j-jvd9rz1916o5g.json",
+      "bytes": 102744,
+      "sha256": "eac0ddba83ff8abb19b7292c7cb5b05488bf3bc95e097486f225604c571a23ab"
+    },
+    {
+      "path": "evaluation/local-backups/v1_eval-mxkh141j-jvd9rz1916o5g_student-revised.json",
+      "bytes": 103034,
+      "sha256": "c99012f95f78117cc41f8a5f500fac449a532223263504f845b8aa66cbbd2d50"
+    },
+    {
+      "path": "evaluation/local-backups/v2_eval-mxlmu5rz-17a8ssb1dng62k.json",
+      "bytes": 103522,
+      "sha256": "e23bd6dd4954728ae63986cc7eb8d57fcef27078cbd5e8d5a21a3c77a90f7d20"
+    },
+    {
+      "path": "evaluation/results-archive.js",
+      "bytes": 208757,
+      "sha256": "602072fbb2c425ff39acf55635ccaf91b450a78f7e5a11b8e8f5cfc606aca99c"
+    },
+    {
+      "path": "evaluation/reviews/K04_student_confirmation.json",
+      "bytes": 529,
+      "sha256": "d07e006a268d8304974805d4d130d505d23f010cb2ad887af4e8961f8224df96"
+    },
+    {
+      "path": "evaluation/reviews/server-log-reconciliation_2026-12-13.json",
+      "bytes": 35130,
+      "sha256": "a0b500d43d0bc5caf5c6e783db946d5fdee15e4aabf98d4dccf18e3956793d44"
+    },
+    {
+      "path": "evaluation/reviews/v1_review_notes.json",
+      "bytes": 8752,
+      "sha256": "d9566af1b94a9cace2f24292b8affa7873f617d21778f5df6ded6d5e21a1314c"
+    },
+    {
+      "path": "evaluation/reviews/v1_student_revision_receipt.json",
+      "bytes": 1420,
+      "sha256": "e3576cd4bc862feb01598a186edfc3a2b2e304a38f0ff0b07db5ec2a98d580ac"
+    },
+    {
+      "path": "evaluation/reviews/v1_v2_metrics.json",
+      "bytes": 936,
+      "sha256": "c0b45ef529552c6fa0b808880c2c6e4b10e3756407db1b012110d2c28f006554"
+    },
+    {
+      "path": "evaluation/reviews/v1_评分复核_2026-12-13.md",
+      "bytes": 10761,
+      "sha256": "9b436a9600b425d858de5cc410b56910b8560ed7e6e163abbf6aab93eb29a241"
+    },
+    {
+      "path": "evaluation/reviews/v2_archive_receipt.json",
+      "bytes": 1021,
+      "sha256": "cd7c64a1d9092b83332d20362cbf69d8abfadcedfac2ce74c2f8325cc11be780"
+    },
+    {
+      "path": "evaluation/reviews/v2_review_notes.json",
+      "bytes": 7532,
+      "sha256": "809811db739b7e582481589466683582d2e35fc89a0ff76d8f24a6ea3da4941d"
+    },
+    {
+      "path": "evaluation/reviews/v2_评分复核_2026-12-13.md",
+      "bytes": 9141,
+      "sha256": "d4c59917eda9ed692afe6f41faec2f6a13ac2d69937fd349382213c3d187ad11"
+    },
+    {
+      "path": "evaluation/tests.draft.js",
+      "bytes": 18613,
+      "sha256": "efd36085b550223f0c13044c484baa7b32198fddf38bc664ecdbafacb2836f4d"
+    },
+    {
+      "path": "evaluation/tests.draft.json",
+      "bytes": 18479,
+      "sha256": "9761a16b9aa57cb928c0aa0d253298223c816c2ddb8fbd746557a5e802129588"
+    },
+    {
+      "path": "evaluation/versions/teaching_r01_knowledge-data.js",
+      "bytes": 99209,
+      "sha256": "3fb04c9779f36a61ac9596fd7d7a8c384c0d3ffced7cab9067fbfdadc712b965"
+    },
+    {
+      "path": "evaluation/versions/teaching_r01_sources/docs/十周知识卡_初稿.md",
+      "bytes": 21262,
+      "sha256": "c05def78857161fb6b4f1fcfd71ae2d1454d1b9a0b38501ba682da975feacce7"
+    },
+    {
+      "path": "evaluation/versions/teaching_r01_sources/docs/学习助手人设.md",
+      "bytes": 9459,
+      "sha256": "c9576c3fcef3b20baea256c20cc17cf50ebd4a1f04b79ea71adeb5fde3c75b2c"
+    },
+    {
+      "path": "evaluation/versions/teaching_r01_sources/knowledge-data.js",
+      "bytes": 99209,
+      "sha256": "3fb04c9779f36a61ac9596fd7d7a8c384c0d3ffced7cab9067fbfdadc712b965"
+    },
+    {
+      "path": "evaluation/versions/teaching_r01_sources/scripts/build-content.py",
+      "bytes": 5623,
+      "sha256": "bd851920052d54750375c9982b44a17e8da3f4be24e5f3ed73aac0501eb358c8"
+    },
+    {
+      "path": "evaluation/versions/teaching_r01_sources/skills/W09_工作记忆_初稿.md",
+      "bytes": 21168,
+      "sha256": "50148dcaef6c89354499ebab9bd9b524ea3f93b84d6b567449de8c8f046ae9e2"
+    },
+    {
+      "path": "evaluation/versions/teaching_r01_system.txt",
+      "bytes": 47852,
+      "sha256": "76547c850d8d8560471d6281788539421fc263cf41144e51847c83dd901a5c0c"
+    },
+    {
+      "path": "evaluation/versions/teaching_r01_to_r02.diff",
+      "bytes": 3691,
+      "sha256": "b77484f1956da10ef4eae20022eeb9d8fd7770a4be6ef9fdc30e5442b5d0a1d1"
+    },
+    {
+      "path": "evaluation/versions/teaching_r02_knowledge-data.js",
+      "bytes": 100394,
+      "sha256": "966b7131e126c926b16320a733b82411181a02911afe9b29c007bf6573beeaaa"
+    },
+    {
+      "path": "evaluation/versions/teaching_r02_manifest.json",
+      "bytes": 3110,
+      "sha256": "16cccfb230d3833446bb2481256aa7a51458eda37594f346d994d7ab9b4e35ba"
+    },
+    {
+      "path": "evaluation/versions/teaching_r02_sources/app.js",
+      "bytes": 5458,
+      "sha256": "5a768ddc486a6d91eb5db4da4ff38d4670e8a84a53bd243d61cd9e6589bf95f6"
+    },
+    {
+      "path": "evaluation/versions/teaching_r02_sources/docs/十周知识卡_初稿.md",
+      "bytes": 21382,
+      "sha256": "43c37d1d8c55b5952db984a9bf160be20e4f670880245e18a3bf07e266518dd2"
+    },
+    {
+      "path": "evaluation/versions/teaching_r02_sources/docs/学习助手人设.md",
+      "bytes": 9459,
+      "sha256": "c9576c3fcef3b20baea256c20cc17cf50ebd4a1f04b79ea71adeb5fde3c75b2c"
+    },
+    {
+      "path": "evaluation/versions/teaching_r02_sources/knowledge-data.js",
+      "bytes": 100394,
+      "sha256": "966b7131e126c926b16320a733b82411181a02911afe9b29c007bf6573beeaaa"
+    },
+    {
+      "path": "evaluation/versions/teaching_r02_sources/scripts/build-content.py",
+      "bytes": 6585,
+      "sha256": "96840a2e2fada197e2c136d05a6195b28f21e1458c04dde49c0db895df4acf4d"
+    },
+    {
+      "path": "evaluation/versions/teaching_r02_sources/skills/W09_工作记忆_初稿.md",
+      "bytes": 21196,
+      "sha256": "95a5e65707ed91e68b1e85fd60753ba15442552eb63e8a7f8a8df6a865a027ce"
+    },
+    {
+      "path": "evaluation/versions/teaching_r02_sources/ui.js",
+      "bytes": 4358,
+      "sha256": "aa6ac347d35bce59354eec1bec92f432d1facee5186a2d22b1583f37e999bcff"
+    },
+    {
+      "path": "evaluation/versions/teaching_r02_system.txt",
+      "bytes": 48922,
+      "sha256": "633d7b9f547e94f1c1e7e3e245599a7ea68f5d39bd6c3ad8a6c000ed08c46b20"
+    },
+    {
+      "path": "evaluation/versions/teaching_r02_to_r03.diff",
+      "bytes": 5879,
+      "sha256": "8677d9db67773cda7bc6e26c012fe4d31112b4897a63ba3e887dd8f72757a16f"
+    },
+    {
+      "path": "evaluation/versions/teaching_r03_system.txt",
+      "bytes": 49452,
+      "sha256": "e96d248bac76bc3f14ad4f95255fef2c8dc0406eaac50ad4a89de7814bb937ed"
+    },
+    {
+      "path": "evaluation/versions/v1_system.txt",
+      "bytes": 43305,
+      "sha256": "61e21a01c495f5d4fe4d18f1fc11c00757f96ef81db2761d3e08ea061049d2f6"
+    },
+    {
+      "path": "evaluation/versions/v1_to_v2_system.diff",
+      "bytes": 3191,
+      "sha256": "fa8c0418b42dfff07fcb3fc70ca61fbc9e683476c7d5a18afbbdc2a88dc19acb"
+    },
+    {
+      "path": "evaluation/versions/v1_to_v2_system_r01.diff",
+      "bytes": 1794,
+      "sha256": "7b9ff87b6f788478197d4cefda6c0ea3b0ed20219a277859e9399ac9a30645a3"
+    },
+    {
+      "path": "evaluation/versions/v2_knowledge-data.js",
+      "bytes": 94916,
+      "sha256": "aa42ca813eae266108d7967aab33a695a13c61f614ae4ad11ffeb31d3f94d1f0"
+    },
+    {
+      "path": "evaluation/versions/v2_sources/docs/十周知识卡_初稿.md",
+      "bytes": 20920,
+      "sha256": "cbd0b1e6ce0edb9d5a79d8c843f46d20375417c1f0581c3aa4bdb54764e19c4c"
+    },
+    {
+      "path": "evaluation/versions/v2_sources/docs/学习助手人设.md",
+      "bytes": 8422,
+      "sha256": "a0ffcb72a62679568e47e79c2fe6a9412ffddbae1e3b8e045b982ec124d2e910"
+    },
+    {
+      "path": "evaluation/versions/v2_sources/knowledge-data.js",
+      "bytes": 94916,
+      "sha256": "aa42ca813eae266108d7967aab33a695a13c61f614ae4ad11ffeb31d3f94d1f0"
+    },
+    {
+      "path": "evaluation/versions/v2_sources/manifest.json",
+      "bytes": 618,
+      "sha256": "fbad36d1eb70c97424f91452fec492d310c02c294c1cc358de93f7cec3755c21"
+    },
+    {
+      "path": "evaluation/versions/v2_sources/scripts/build-content.py",
+      "bytes": 5616,
+      "sha256": "2097d06b691ddf1fdefaedd468e1b5063dab7c520fb0bae6cc2cd58b8fe8bfdb"
+    },
+    {
+      "path": "evaluation/versions/v2_sources/skills/W09_工作记忆_初稿.md",
+      "bytes": 19608,
+      "sha256": "c2203ee61136a36963df4fd91d8731417c7c54f11c881b7bc4a921272bce3c4f"
+    },
+    {
+      "path": "evaluation/versions/v2_system.txt",
+      "bytes": 45460,
+      "sha256": "f5b2a4f97d49e5876f63f933772964339e07cb8e9b67ebc892c28bb64da1bdd4"
+    },
+    {
+      "path": "evaluation/versions/v2_system_r01.txt",
+      "bytes": 44436,
+      "sha256": "247d104361d17db812bb51d363bd8fdec130385143f738cebaf8252487d66d6b"
+    },
+    {
+      "path": "evaluation/versions/v2_system_r02.txt",
+      "bytes": 45460,
+      "sha256": "f5b2a4f97d49e5876f63f933772964339e07cb8e9b67ebc892c28bb64da1bdd4"
+    },
+    {
+      "path": "evaluation/versions/v2_to_teaching_r01.diff",
+      "bytes": 12310,
+      "sha256": "4d4e327e0a0e03dff801183798c8ca50c3177f42befc9a3e670e007b088675e4"
+    },
+    {
+      "path": "evaluation-store.js",
+      "bytes": 2973,
+      "sha256": "7806df8d9d7656e5a5b411f9c1a8df5b434134d28f88e4bc6700be9297fc3635"
+    },
+    {
+      "path": "index.html",
+      "bytes": 4224,
+      "sha256": "22c06ba3d6a8656d4684e7d37f7d2abf402fe8eef445901f686ee839753535ec"
+    },
+    {
+      "path": "iteration-plan.js",
+      "bytes": 2951,
+      "sha256": "ddae5b8796b1fcf7d525d9faf9fb9f7ccb283f1b22f71e6d077f7685a1e2281a"
+    },
+    {
+      "path": "knowledge-data.js",
+      "bytes": 101259,
+      "sha256": "7b4840a75e47fc611a6589b62d6f2d9eb940232e10fb9117ff9aae054fc5feaa"
+    },
+    {
+      "path": "library.html",
+      "bytes": 2664,
+      "sha256": "98fbaba1db896f7de137f0c1f0856fbff431ba7741bc2bcc629402756e544ef8"
+    },
+    {
+      "path": "library.js",
+      "bytes": 2888,
+      "sha256": "7a8a888177c29b9ea00e054639e4296f008fb07839d745b6ecdc256e0aaee7ba"
+    },
+    {
+      "path": "README.md",
+      "bytes": 26632,
+      "sha256": "3b1cdec0451dfef274dca88ba700b8a2c4cc58e49e30a528bc3077a78f62b0b5"
+    },
+    {
+      "path": "results-data.js",
+      "bytes": 769,
+      "sha256": "ef004882025df187eb8936ae241008c7a6dc0c3e1eba473350a0a13b802137d2"
+    },
+    {
+      "path": "results.html",
+      "bytes": 5514,
+      "sha256": "b5dc773c23e309ff35802dd2756c9c7c7334dd25ca884256747c809fd06c930e"
+    },
+    {
+      "path": "results.js",
+      "bytes": 9216,
+      "sha256": "f63c3f3abd5d8efd1f0804b7ac4d1f296f73c8ce1deb43b59ed4f2045edda48c"
+    },
+    {
+      "path": "scripts/build-content.py",
+      "bytes": 7305,
+      "sha256": "4143104f7148e3380af652484b1c3560705fa386a8be470c9a962f09cbb92ca9"
+    },
+    {
+      "path": "scripts/build-deep-review.py",
+      "bytes": 15034,
+      "sha256": "7a8c104d7e6156257acf91efd9039acfcd8861cef57ce9f60a7a5c2318b3743d"
+    },
+    {
+      "path": "scripts/build-evaluation-draft.py",
+      "bytes": 8268,
+      "sha256": "2913944ddd82cc684f6c0f96e8f7e42ad9cd6e8bfe3e87e301e84bdf2e00138b"
+    },
+    {
+      "path": "scripts/build-iteration-plan.py",
+      "bytes": 1932,
+      "sha256": "b09db53359f40d987bd0ab58d120a9a0fc64f32dfdac29ad348ba63205986ca9"
+    },
+    {
+      "path": "scripts/build-results-archive.py",
+      "bytes": 2087,
+      "sha256": "ba6a113b62cae6ac20c76df1ee547212a5684a9ce4581d4565f57c8aa68a0b22"
+    },
+    {
+      "path": "scripts/build-teaching-report.py",
+      "bytes": 11009,
+      "sha256": "aecc42d55f4b60ec4d955af1ca9761fac5e5fbdec2ab61b9e872f2598ffb9eef"
+    },
+    {
+      "path": "scripts/check-error-recovery.cjs",
+      "bytes": 2736,
+      "sha256": "e8b585dab352b2f4f8bc4667f1e4130daadbd778e18bcc21c09367f894285c69"
+    },
+    {
+      "path": "scripts/check-results-data.cjs",
+      "bytes": 2232,
+      "sha256": "76ea4fcb8fa2000175ba3fd51f1322c5017903cbf693f155e9a71b94af7ff239"
+    },
+    {
+      "path": "scripts/check-teaching-revision.cjs",
+      "bytes": 4762,
+      "sha256": "42f300e80f5b889c6879205cac8d3f71b7f87ec3d98289d7237d8b1eab89dd17"
+    },
+    {
+      "path": "scripts/check-v2-preparation.cjs",
+      "bytes": 3980,
+      "sha256": "cfd9fc7f115adb3d2993472412a0a4de07ccf97fd0d266286497c151aea109fe"
+    },
+    {
+      "path": "scripts/dev-check-teaching.cjs",
+      "bytes": 4255,
+      "sha256": "ddf69e3693b0b9c5fa847a2ed23637aa779d0235e9fa34363ab41de5aa4f9000"
+    },
+    {
+      "path": "scripts/dev-check-v2.cjs",
+      "bytes": 3279,
+      "sha256": "e5cb6b05baeeed01e6cf11ed855fab4b7dc28d298883ed981f3ec79cbe29486f"
+    },
+    {
+      "path": "scripts/prepare-github-submission.py",
+      "bytes": 4063,
+      "sha256": "93696012f63dd74b535a98fa721a26ca6abd56b0142803fbd1190a7be9dab860"
+    },
+    {
+      "path": "scripts/reconcile-server-export.py",
+      "bytes": 10662,
+      "sha256": "4dab6e5f11791ba64e48b951514a40fcc36d02d12b0aa3296b805c6e4499b2c1"
+    },
+    {
+      "path": "skills/W09_工作记忆_初稿.md",
+      "bytes": 21252,
+      "sha256": "453d192a94834970b0d76feeafcfe50f28ff44818d99921c8583a2b47ab7efd0"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 24418,
+      "sha256": "9989222c2562ea3d4596dc3388fd9b1e480b72a38c39456e3404bc125da7bde6"
+    },
+    {
+      "path": "teaching-results.html",
+      "bytes": 2329,
+      "sha256": "366ed89a39fd796b627c5d3a91d8bd9e910f198c30a6d68086a44224b39debbe"
+    },
+    {
+      "path": "teaching-results.js",
+      "bytes": 1302,
+      "sha256": "06dbbf7f4aa08442cbf883565ea7d4443b8755a8edbd40bae59a76cfd2cb99e8"
+    },
+    {
+      "path": "ui.js",
+      "bytes": 5119,
+      "sha256": "a4ef5398ec8b9db4f301d6cb55c7e7ee97d4f6f84ea7e124b75a7a3c3b2b6645"
+    },
+    {
+      "path": "课件/北师大_工程心理学_W05-08.pdf",
+      "bytes": 26695219,
+      "sha256": "be4df275d4443752640928597be9331db91aefa0d85452f350fe16e518f922fb"
+    },
+    {
+      "path": "课件/北师大_工程心理学_W09.pdf",
+      "bytes": 2930392,
+      "sha256": "006b9af1ba285bebc882abdca6ded33990642b6f3f2cf06f6815223854442b94"
+    },
+    {
+      "path": "课件/北师大_工程心理学_W1-04.pdf",
+      "bytes": 39575765,
+      "sha256": "e66f22a7a323f81d2f1ad1fb45f4c942125b55eada3b3868235dbaa279c3710d"
+    },
+    {
+      "path": "课件/北师大_工程心理学_W10.pdf",
+      "bytes": 2350052,
+      "sha256": "de67ab5fa1d81f355d91e206d2c23fdea247a1bc2434e103b2886f1ee4dd8aee"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "recorded_date": "2026-12-13",
+  "source": "学生在本聊天提供的三张真实网页截图",
+  "image_processing": "仅复制原文件，未裁剪、重绘或修改截图内容",
+  "images": [
+    {
+      "file": "01_chat.png",
+      "description": "学习对话、出处和隐私提示",
+      "width": 2832,
+      "height": 1650,
+      "bytes": 419458,
+      "sha256": "7ff3cbca9d0a849352c2fbd32727f1181201d4e177b504ebcabab38c54db89f6"
+    },
+    {
+      "file": "02_knowledge.png",
+      "description": "W9 知识卡、PDF 页码和研究线索",
+      "width": 2829,
+      "height": 4875,
+      "bytes": 759695,
+      "sha256": "31d850fc8073ac58113638dd9d07d7af99379e375512ecffee2a01e63e78ea53"
+    },
+    {
+      "file": "03_evaluation.png",
+      "description": "真实 v1/v2 对比和测试前修改决策",
+      "width": 2529,
+      "height": 4860,
+      "bytes": 794656,
+      "sha256": "f925e0611f2dc4f583cdcacdbdee2254adf9e4bf42dcf0e69b8148edeafeb18a"
+    }
+  ]
+}

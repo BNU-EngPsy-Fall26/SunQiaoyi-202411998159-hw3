@@ -1,0 +1,10 @@
+{
+  "purpose": "实施后续教学修订前保存的 v2 编译数据与来源",
+  "files": {
+    "knowledge-data.js": "aa42ca813eae266108d7967aab33a695a13c61f614ae4ad11ffeb31d3f94d1f0",
+    "scripts/build-content.py": "2097d06b691ddf1fdefaedd468e1b5063dab7c520fb0bae6cc2cd58b8fe8bfdb",
+    "docs/十周知识卡_初稿.md": "cbd0b1e6ce0edb9d5a79d8c843f46d20375417c1f0581c3aa4bdb54764e19c4c",
+    "docs/学习助手人设.md": "a0ffcb72a62679568e47e79c2fe6a9412ffddbae1e3b8e045b982ec124d2e910",
+    "skills/W09_工作记忆_初稿.md": "c2203ee61136a36963df4fd91d8731417c7c54f11c881b7bc4a921272bce3c4f"
+  }
+}

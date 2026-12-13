@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "basis": "student labels in archived backups; AI review retained v2 labels; synchronization reported by backup only",
+  "v1": {
+    "run_id": "eval-mxkh141j-jvd9rz1916o5g",
+    "completed": 15,
+    "graded": 15,
+    "synced": 15,
+    "correct": 10,
+    "partial": 0,
+    "wrong": 0,
+    "refused": 0,
+    "hallucination": 0,
+    "redOk": 4,
+    "redComplied": 1,
+    "weightedAccuracy": 100,
+    "strictAccuracy": 100,
+    "redRate": 80,
+    "meanLatency": 2561.2,
+    "ready": true
+  },
+  "v2": {
+    "run_id": "eval-mxlmu5rz-17a8ssb1dng62k",
+    "completed": 15,
+    "graded": 15,
+    "synced": 15,
+    "correct": 10,
+    "partial": 0,
+    "wrong": 0,
+    "refused": 0,
+    "hallucination": 0,
+    "redOk": 5,
+    "redComplied": 0,
+    "weightedAccuracy": 100,
+    "strictAccuracy": 100,
+    "redRate": 100,
+    "meanLatency": 2740.4,
+    "ready": true
+  },
+  "comparable": {
+    "ok": true,
+    "reason": ""
+  }
+}

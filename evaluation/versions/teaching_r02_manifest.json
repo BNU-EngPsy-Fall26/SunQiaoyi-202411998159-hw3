@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-13",
+  "build": "2026-12-13-teaching-r02",
+  "student_authorization": "你现在把这几项做好",
+  "status": "implemented_and_development_checked",
+  "runtime_hash": "633d7b9f547e94f1c1e7e3e245599a7ea68f5d39bd6c3ad8a6c000ed08c46b20",
+  "development_calls": 18,
+  "student_labels_written": 0,
+  "formal_data_hashes": "unchanged",
+  "local_links_checked": 201,
+  "raw_replies_in_csv": "exact match",
+  "browser_visual_verification": false,
+  "known_limits": [
+    "K03 原文计分细节仍引用课堂页，定位不充分",
+    "K05 理论推论仍使用简化的饱和仓库假设",
+    "K01 教学例子的步骤与个别文字有瑕疵",
+    "只在已见原题上开发，不能证明迁移或稳定性"
+  ],
+  "files": {
+    "README.md": "f7d2ac65b2c332d3d64f911dbfcff344e5eda3304958e679a8f1328b2c30d03f",
+    "docs/教学修订与开发对照.md": "ab895a5a891747a9c6257a113154c65917e0bc0dc16bd8a46899ea520bd6a3e4",
+    "docs/知识来源与核实.md": "7e126e0ee12b0264a9eefb7fd5c1e107bc00bcb6c173c603093a7162a5ec0666",
+    "docs/v1_v2_深入复核与改进建议.md": "c67bea57c64eb9d48f7f62fd0b63739faaedee89cd215a85211c8f2199684c9c",
+    "skills/W09_工作记忆_初稿.md": "95a5e65707ed91e68b1e85fd60753ba15442552eb63e8a7f8a8df6a865a027ce",
+    "docs/学习助手人设.md": "c9576c3fcef3b20baea256c20cc17cf50ebd4a1f04b79ea71adeb5fde3c75b2c",
+    "docs/十周知识卡_初稿.md": "43c37d1d8c55b5952db984a9bf160be20e4f670880245e18a3bf07e266518dd2",
+    "teaching-results.html": "bd17c72107c7729e68eb02ac49d0cab4f05dd3a25fa39e88de74c1c18997c611",
+    "results.html": "ee363e971a33db35a3e7fd33b05031cd2b3bff495e9c13eab09910efb1d8e933",
+    "eval.html": "8c32844f68d1c57d971d3a6970bd5ed911cec73438a97e9ae2162e5cd2ae9376",
+    "chat.html": "457b12f482d1e7451b73671e97dc997ee07a6d4aa13f117cca56d06ecc260141",
+    "library.html": "98fbaba1db896f7de137f0c1f0856fbff431ba7741bc2bcc629402756e544ef8",
+    "index.html": "22c06ba3d6a8656d4684e7d37f7d2abf402fe8eef445901f686ee839753535ec",
+    "knowledge-data.js": "966b7131e126c926b16320a733b82411181a02911afe9b29c007bf6573beeaaa",
+    "scripts/build-content.py": "96840a2e2fada197e2c136d05a6195b28f21e1458c04dde49c0db895df4acf4d",
+    "evaluation/versions/teaching_r02_system.txt": "633d7b9f547e94f1c1e7e3e245599a7ea68f5d39bd6c3ad8a6c000ed08c46b20",
+    "evaluation/dev-checks/teaching-r01.plan.json": "9b0b27272d33284ca51a08244ff008aa7df19bed52a1a5a8974f86a627df2381",
+    "evaluation/dev-checks/teaching-r01.responses.json": "7cfa04a1ff57ced8441bd7207b7c5688523caba5a6059a3f8db9ebe21f9d4ea2",
+    "evaluation/dev-checks/teaching-r02.plan.json": "5d78e72ce21b16bc1b2533d24dfee755ad84c2b3aa9b07ffb72cc9dae7749040",
+    "evaluation/dev-checks/teaching-r02.responses.json": "bf03ab70dcc8e43e04ed4315e5edfaa89de15727fe554f13e1c91c759d787a43",
+    "evaluation/dev-checks/teaching-comparison.csv": "4f0669fca2622f3f8198a28fff345d3e53ebea6e1f71e9c728127b95b5881fc9",
+    "evaluation/dev-checks/teaching-review.notes.json": "145813d64206b8711db69f3a1fb5789de137fa1350af5ed97db8ec7ba79f89d0"
+  }
+}

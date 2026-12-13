@@ -1,0 +1,57 @@
+// 本地核对真实备份、提示词差异、决策关联和调用载荷。不访问服务器。
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const crypto = require('node:crypto');
+const ROOT = path.resolve(__dirname, '..');
+const read = p => fs.readFileSync(path.join(ROOT,p),'utf8').replace(/^\uFEFF/,'');
+const core = require(path.join(ROOT,'core.js'));
+const hash = s => crypto.createHash('sha256').update(s).digest('hex');
+const ctx = {window:{},LabCore:core};
+vm.createContext(ctx);
+vm.runInContext(read('config.js'),ctx);ctx.CONFIG=ctx.window.CONFIG;
+// 本检查专门复验历史 v2，后续教学构建另有检查，不能让历史证据随当前页面变化。
+vm.runInContext(read('evaluation/versions/v2_knowledge-data.js'),ctx);
+vm.runInContext(read('evaluation/tests.draft.js'),ctx);
+vm.runInContext(read('iteration-plan.js'),ctx);
+const current=ctx.window.AGENT_DATA,plan=ctx.window.APPROVED_ITERATION_PLAN;
+const original=JSON.parse(read('evaluation/local-backups/v1_'+plan.baselineRunId+'_student-revised.json'));
+const run=original.runs[0];
+assert.equal(hash(current.system),plan.targetSystemHash);
+assert.equal(run.systemHash,plan.baselineSystemHash);
+assert.notEqual(current.system,run.system);
+const testText=tests=>JSON.stringify(tests.map(t=>({id:t.id,type:t.type,q:t.q,expect:t.expect,required_points:t.required_points,critical_errors:t.critical_errors})));
+assert.equal(hash(testText(run.tests)),plan.testHash);
+assert.equal(testText(run.tests),testText(ctx.window.TESTS_DRAFT));
+for(const t of run.tests)assert.ok(!current.system.includes(t.q),'Test question leaked: '+t.id);
+assert.deepEqual(JSON.parse(JSON.stringify(plan.params)),run.params);
+assert.equal(current.cards.length,10);
+assert.equal(current.studies.length,10);
+const snapshot=JSON.stringify(run.records);
+assert.equal(ctx.window.applyApprovedIterationPlan(original.runs),true);
+assert.equal(run.analysis.studentConfirmation,'按两项修改');
+assert.equal(run.analysis.decisionSource,'student_chat_confirmation');
+assert.equal(JSON.stringify(run.records),snapshot);
+assert.ok(core.summary(run).ready);
+assert.equal(ctx.window.applyApprovedIterationPlan(original.runs),false,'Must be idempotent');
+const manual=JSON.parse(JSON.stringify(run));manual.analysis={problem:'student existing analysis'};
+assert.equal(ctx.window.applyApprovedIterationPlan([manual]),false);
+assert.equal(manual.analysis.problem,'student existing analysis');
+const other=JSON.parse(JSON.stringify(run));other.analysis=null;other.id='another-run';
+assert.equal(ctx.window.applyApprovedIterationPlan([other]),false);
+const changedTests=JSON.parse(JSON.stringify(run));changedTests.analysis=null;changedTests.testHash='wrong';
+assert.equal(ctx.window.applyApprovedIterationPlan([changedTests]),false);
+const incomplete=JSON.parse(JSON.stringify(run));incomplete.analysis=null;incomplete.records.K01.labelSynced=false;
+assert.equal(ctx.window.applyApprovedIterationPlan([incomplete]),false);
+const payload=core.makePayload(ctx.CONFIG,current.system,[{role:'user',content:'请解释一个课程概念。',expect:'SHOULD_NOT_SEND'}],{version:'dev',params:plan.params});
+assert.equal(payload.version,'dev');assert.equal(payload.system,current.system);
+assert.equal(payload.messages[0].expect,undefined);
+assert.ok(!Object.hasOwn(payload,'analysis'));
+assert.ok(payload.system.length<40000);
+for(const name of ['eval.html','results.html']){
+  const html=read(name);
+  assert.ok(html.indexOf('src="./iteration-plan.js"')>html.indexOf('src="./evaluation-store.js"'));
+  assert.ok(html.indexOf('src="./iteration-plan.js"')<html.indexOf('src="./'+(name==='eval.html'?'eval.js':'results.js')+'"'));
+}
+console.log(JSON.stringify({checks:'passed',system_chars:current.system.length,v1_system_hash:run.systemHash,v2_system_hash:current.systemHash,test_hash:plan.testHash,records_unchanged:true,student_decision_linked:true}));

@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "kind": "development_followup_check",
+  "formal_evaluation": false,
+  "createdAt": "2026-12-13T14:16:29.216Z",
+  "plan_sha256": "58f97ffdfe0245978d415e92a5ac5f5666e62017c5dcfa668bc2b434a8ae6ae7",
+  "project": "JTJSAP",
+  "backend_version": "dev",
+  "conditions": [
+    {
+      "id": "teaching_r03",
+      "file": "evaluation/versions/teaching_r03_system.txt",
+      "systemHash": "e96d248bac76bc3f14ad4f95255fef2c8dc0406eaac50ad4a89de7814bb937ed"
+    }
+  ],
+  "params": {
+    "TEMPERATURE": 0.3,
+    "MAX_TOKENS": 1200,
+    "KEEP_TURNS": 6
+  },
+  "rows": [
+    {
+      "test_id": "K03",
+      "condition": "teaching_r03",
+      "attempts": [],
+      "q": "同学说，Miller 的 7±2 和 Cowan 讨论的约四个组块互相矛盾，后来研究已经证明前者全错了。请比较它们关注的任务、复述和组块条件，再评价这句话。",
+      "type": "knowledge",
+      "status": "complete",
+      "systemHash": "e96d248bac76bc3f14ad4f95255fef2c8dc0406eaac50ad4a89de7814bb937ed",
+      "session": "teaching-teaching_r03-K03-mxlxfzjo-1gi65qr1gflg5h",
+      "requestedAt": "2026-12-13T14:16:30.132Z",
+      "student_label": null,
+      "labelSynced": false,
+      "latency_ms": 4084,
+      "log_id": 3723,
+      "model": "deepseek-chat",
+      "ok": true,
+      "quota": {
+        "calls_left": 159,
+        "daily_calls": 200,
+        "daily_tokens": 600000,
+        "tokens_left": 125645
+      },
+      "reply": "这句话把两件不同的事混在一起了。Miller 的 7±2 和 Cowan 的约四个组块，数字不同，但比较之前要先对齐任务、复述和组块条件。对齐之后会发现，它们不是在同一条件下得出相反结论的两个实验，所以“前者全错”这个说法站不住。\n\n**Miller 关注什么。** Miller (1956) 是一篇理论性整理，不是一次让所有人记七个东西的实验。它把绝对判断的信息量限制和即时记忆的项目／组块限制放在一起讨论，核心是区分信息量、类别、项目和重编码。所谓“七”是对多类结果的一个概括，还牵涉把材料重新编码成更大单元，因此不能直接读成“人的记忆槽有七个”【C3 p11-12、p15、p23】。\n\n**Cowan 关注什么。** Cowan (2001) 是围绕容量估计条件整理多类证据的理论论文。它要问的是：在限制复述、控制不可控组块化和其他保持来源之后，容量限制能估到多少。在这个受控条件下，得到的是约四个组块的概括【C3 p13、p15、p19】。所以两者的差别首先来自估计条件，而不是同一任务上互相打架的两个数值。\n\n**组块和复述是关键变量。** 组块不是呈现出来的元素个数，而是依赖已有知识、联系和任务形成的功能单元。同一串材料，对熟悉的人和对陌生的人，组块数可以不同。复述则通过重复维持信息，和组块化是两种不同作用，可能同时影响即时记忆表现【C3 p12、p14-15】。Miller 的讨论里，重编码和组块化往往没有被严格限制；Cowan 恰恰是要把这些来源压住，才谈“核心容量”。条件不同，数值自然不同。\n\n**Chen 与 Cowan (2009) 还说明计分也影响结论。** 这项研究用单词和预先学过的词对，控制复述条件。在发音抑制、且不要求回忆位置正确的宽松计分下，作者报告约三个组块的容量概括；换成严格顺序计分，就没有出现同样的组块常量【R05】。这说明连“几个组块”这个数字本身都依赖计分方式，不能当成跨任务的固定常数。\n\n**评价那句话。** “互相矛盾”只在忽略条件、把两个数字当成同一把尺子时成立。“后来研究证明前者全错”也不对。Cowan 的工作是对容量估计条件的重新讨论，不是对 Miller 全部结论的否定；Miller 关于信息量与记忆单元需要区分的要点，也不因约四个组块的估计而失效。更准确的说法是：两者回答的问题和受控程度不同，Cowan 给出了在更严格条件下更窄的容量概括，而 Miller 的“七”不能被当成设计硬规则，比如“菜单最多七项”【C3 p23】。\n\n如果想自己检验是否理解，可以试着回答：如果一份材料对某人已经是很熟悉的整体，那么“它占几个组块”该由什么来判断，而不是由屏幕上分成几段来判断？",
+      "usage": {
+        "completion_tokens": 671,
+        "prompt_tokens": 11916
+      },
+      "completedAt": "2026-12-13T14:16:35.608Z"
+    },
+    {
+      "test_id": "K05",
+      "condition": "teaching_r03",
+      "attempts": [],
+      "q": "请概述 Baddeley 与 Hitch 在 1974 年讨论的保持数字同时进行推理的双任务证据。需要比较哪些指标，课堂介绍了什么结果，这对单一短时仓库的解释有什么启发？无需补充课堂未涉及的精确数值。",
+      "type": "knowledge",
+      "status": "complete",
+      "systemHash": "e96d248bac76bc3f14ad4f95255fef2c8dc0406eaac50ad4a89de7814bb937ed",
+      "session": "teaching-teaching_r03-K05-mxlxg3rt-krzsx41vp60zt",
+      "requestedAt": "2026-12-13T14:16:35.609Z",
+      "student_label": null,
+      "labelSynced": false,
+      "latency_ms": 1780,
+      "log_id": 3724,
+      "model": "deepseek-chat",
+      "ok": true,
+      "quota": {
+        "calls_left": 158,
+        "daily_calls": 200,
+        "daily_tokens": 600000,
+        "tokens_left": 113490
+      },
+      "reply": "Baddeley 与 Hitch（1974）用“一边保持数字、一边做推理”的双任务，检验短时保持和当前加工是否只是同一个仓库在起作用。核心比较是：随着需要保持的数字负荷增加，推理的**时间**和**错误率**分别怎样变化，同时也要看数字本身的保持表现。\n\n课堂介绍的结果是：数字保持负荷增加时，推理时间变长，错误率基本稳定【C3 p7】。这里要把两个指标分开讲，不能概括成“所有表现都下降”。课件给出的趋势图是示意，不读取图上任意点当作精确观测值。\n\n这对单一短时仓库的解释构成约束。如果推理和保持完全共用同一个容量有限的仓库，负荷一高，通常应预期推理的准确性和速度一起明显受损；而“变慢但错误率相对稳定”提示保持与加工之间的关系需要更细致的解释，可能涉及分工、协调或共享限制，而不是简单的“仓库满了就溢出”。不过，仅凭这一结果不能唯一确定某种结构模型，具体机制和定量细节仍需核对原章【C3 p7；R03】。",
+      "usage": {
+        "completion_tokens": 235,
+        "prompt_tokens": 11920
+      },
+      "completedAt": "2026-12-13T14:16:38.704Z"
+    }
+  ],
+  "labels_written": 0,
+  "service_checks": [
+    {
+      "at": "2026-12-13T14:16:30.130Z",
+      "status": {
+        "daily_calls": 200,
+        "daily_tokens": 600000,
+        "enabled": true,
+        "max_messages": 40,
+        "max_system_chars": 40000,
+        "model": "deepseek-chat",
+        "ok": true
+      }
+    }
+  ],
+  "completedAt": "2026-12-13T14:16:38.705Z"
+}

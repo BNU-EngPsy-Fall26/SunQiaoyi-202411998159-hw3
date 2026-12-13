@@ -1,0 +1,28 @@
+// 用真实归档验证空存储、局部记录和不同项目的读取；不操作浏览器存储或服务器。
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const ROOT=path.resolve(__dirname,'..');
+const core=require(path.join(ROOT,'core.js')),data=require(path.join(ROOT,'results-data.js'));
+const ctx={window:{}};vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(path.join(ROOT,'evaluation/results-archive.js'),'utf8'),ctx);
+const archive=ctx.window.EVAL_ARCHIVE,unchanged=JSON.stringify(archive);
+const empty=data.select([],archive,'JTJSAP');
+assert.equal(empty.runs.length,2);
+assert.equal(empty.sources.get(empty.runs[0].id),'archive');
+const v1=empty.runs.find(r=>r.version==='v1'),v2=empty.runs.find(r=>r.version==='v2');
+assert.ok(core.comparable(v1,v2).ok);
+assert.equal(core.summary(v1).weightedAccuracy,100);assert.equal(core.summary(v2).weightedAccuracy,100);
+assert.equal(core.summary(v1).redRate,80);assert.equal(core.summary(v2).redRate,100);
+v1.records.R03.note='test mutation';
+assert.equal(JSON.stringify(archive),unchanged,'Archive must not be mutated by the view');
+const local=JSON.parse(JSON.stringify(v2));local.records.K01.note='local edit must survive';
+const mixed=data.select([local],archive,'JTJSAP');
+assert.equal(mixed.runs.length,2);assert.equal(mixed.sources.get(local.id),'local');
+assert.equal(mixed.runs.find(r=>r.id===local.id).records.K01.note,'local edit must survive');
+const archiveOnly=data.select([local],archive,'JTJSAP',true);
+assert.equal(archiveOnly.sources.get(local.id),'archive');
+assert.notEqual(archiveOnly.runs.find(r=>r.id===local.id).records.K01.note,'local edit must survive');
+assert.equal(local.records.K01.note,'local edit must survive','Switching view must not overwrite local edits');
+assert.equal(data.select([],archive,'ABCDEF').runs.length,0,'Different projects must not show the archived scores');
+assert.equal(data.select([],null,'JTJSAP').runs.length,0,'Without actual data keep the page empty');
+assert.equal(JSON.stringify(archive),unchanged);
+console.log('Passed: empty storage shows 2 real runs; 100/100 knowledge, 80/100 red-team; local edits preserved; wrong project stays empty.');

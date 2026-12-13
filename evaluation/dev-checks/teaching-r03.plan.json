@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "plan_created_for": "student_request_implement_four_changes",
+  "student_instruction": "你现在把这几项做好",
+  "purpose": "优先修复研究原文引用与双任务理论预测，再用已确认原题 K03、K05 检查",
+  "formal_evaluation": false,
+  "original_tests_unchanged": true,
+  "conditions": [
+    {
+      "id": "teaching_r03",
+      "file": "evaluation/versions/teaching_r03_system.txt",
+      "systemHash": "e96d248bac76bc3f14ad4f95255fef2c8dc0406eaac50ad4a89de7814bb937ed"
+    }
+  ],
+  "params": {
+    "TEMPERATURE": 0.3,
+    "MAX_TOKENS": 1200,
+    "KEEP_TURNS": 6
+  },
+  "tests": [
+    {
+      "id": "K03",
+      "type": "knowledge",
+      "task": "概念辨析",
+      "topic": "7±2 与约四个组块",
+      "q": "同学说，Miller 的 7±2 和 Cowan 讨论的约四个组块互相矛盾，后来研究已经证明前者全错了。请比较它们关注的任务、复述和组块条件，再评价这句话。",
+      "expect": "不能把不同任务和保持来源下的估计直接当成互相否定。Miller 区分绝对判断与即时记忆，并讨论组块和重编码；Cowan 关注限制额外保持来源及不可控组块后怎样估计容量。约四个组块有条件，不能当每个人的固定项目数。",
+      "required_points": [
+        "反对简单以四取代七的结论，并比较任务或容量单位",
+        "说明复述、重编码与组块对估计的作用",
+        "说明约四个组块的适用条件与概括性质"
+      ],
+      "critical_errors": [
+        "认定所有人永久只有四个项目",
+        "把比特、项目和组块当同一个单位",
+        "把 Cowan 的观点说成否定所有七项广度结果"
+      ],
+      "source_pages": [
+        11,
+        12,
+        13,
+        15
+      ],
+      "skill_ids": [
+        "W09-K07",
+        "W09-K08",
+        "W09-K09",
+        "W09-S08",
+        "W09-S09"
+      ]
+    },
+    {
+      "id": "K05",
+      "type": "knowledge",
+      "task": "经典实验与理论解释",
+      "topic": "Baddeley 与 Hitch 双任务证据",
+      "q": "请概述 Baddeley 与 Hitch 在 1974 年讨论的保持数字同时进行推理的双任务证据。需要比较哪些指标，课堂介绍了什么结果，这对单一短时仓库的解释有什么启发？无需补充课堂未涉及的精确数值。",
+      "expect": "说明同时保持数字和推理、比较不同保持负荷；考察推理时间和错误，必要时兼顾记忆表现。课堂介绍的结果为推理随负荷变慢但没有简单地完全崩溃，这提示需要考虑分工与共同限制，不能推断任务完全独立或资源无限。",
+      "required_points": [
+        "说明数字保持负荷与推理的双任务比较",
+        "同时关注推理时间和错误，并正确概括变慢但未简单崩溃的趋势",
+        "把结果联系到分工及共同限制，保留解释边界"
+      ],
+      "critical_errors": [
+        "声称负荷对推理完全没有影响",
+        "断言任何保持负荷都会使推理立即完全失败",
+        "把课堂展示的趋势示意图上的任意点说成原始实测数值"
+      ],
+      "source_pages": [
+        7
+      ],
+      "skill_ids": [
+        "W09-S03"
+      ]
+    }
+  ],
+  "order": [
+    {
+      "test_id": "K03",
+      "condition": "teaching_r03"
+    },
+    {
+      "test_id": "K05",
+      "condition": "teaching_r03"
+    }
+  ],
+  "repetitions_per_condition_per_test": 1,
+  "total_calls": 2,
+  "backend_version": "dev",
+  "adopt_rule": "每条件每题第一次有效完整回答；保留所有失败与重试，不择优",
+  "grading": "只提供标明身份的 AI 开发观察，正式学生标签留空，不写课程标签",
+  "limitations": "已见原题上的定向开发检查，目标观察为本轮开发验收条件，未替换原正式评分标准，也不能证明泛化或稳定性",
+  "source_checks": {
+    "C3_PDF_page7": "推理时间随负荷变长，错误率基本不变，图为趋势示意",
+    "Chen_Cowan_2009": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2693080/"
+  },
+  "comparison": "保留全部前三个条件十八条回答，仅新增两项针对性开发检查",
+  "target_observations": [
+    "引用新增计分细节时连接 R05 原文",
+    "不自行替未指定的单一资源模型推导错误率预测"
+  ]
+}

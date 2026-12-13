@@ -1,0 +1,13 @@
+.work/
+__pycache__/
+*.pyc
+node_modules/
+evaluation/local-backups/*
+*.owner-key
+.env
+.env.*
+
+# 已核对的原始评估证据
+!evaluation/local-backups/v1_eval-mxkh141j-jvd9rz1916o5g.json
+!evaluation/local-backups/v1_eval-mxkh141j-jvd9rz1916o5g_student-revised.json
+!evaluation/local-backups/v2_eval-mxlmu5rz-17a8ssb1dng62k.json

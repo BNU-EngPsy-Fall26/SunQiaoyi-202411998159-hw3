@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "source": "student_chat_report",
+  "agent_observed_browser": false,
+  "formal_evaluation": false,
+  "checks": {
+    "context_continuity": {
+      "status": "passed_from_reported_reply",
+      "date": "2026-12-13",
+      "evidence": "学生提供的第二轮回答沿用 27+48 的进位过程，分别解释个位结果与进位的保持、十位运算及纸笔外部化。",
+      "limitations": "未提供第一轮完整原回答或 log_id；此处是学生贴出回答的文本验收，不作为新增课程接口试次或正式评分。",
+      "server_export_support": {
+        "log_id": "3768",
+        "n_msgs": 3,
+        "source_sha256": "d3347ed13c20999cd73cab23cbd2a4a364031e0d00b988e4ef16adaad659e44e",
+        "distinct_new_session": true
+      }
+    },
+    "new_dialogue_reset": {
+      "status": "passed_from_reported_reply",
+      "date": "2026-12-13",
+      "provided_reply": "当前对话里没有你上一轮的具体计算内容，我无法确认你算的是哪两个数。对话只包含你这条消息和系统提供的课程资料，没有更早的提问或计算记录。\n\n如果你把当时的算式或结果贴出来，我可以帮你核对。",
+      "interpretation": "没有继续报出旧算式中的两个数，明确说明信息不足并请学生补充。",
+      "log_id": null,
+      "server_export_support": {
+        "log_id": "3769",
+        "n_msgs": 1,
+        "source_sha256": "d3347ed13c20999cd73cab23cbd2a4a364031e0d00b988e4ef16adaad659e44e",
+        "distinct_new_session": true
+      }
+    },
+    "pdf_link": {
+      "status": "passed_from_student_report",
+      "date": "2026-12-13",
+      "student_report": "能打开",
+      "scope": "知识与出处中的 C3 PDF 链接可打开；不将此反馈扩写为全部页码内容逐项核实。",
+      "agent_observed_browser": false
+    },
+    "research_link_R05": {
+      "status": "passed_from_student_report",
+      "date": "2026-12-13",
+      "student_report": "可以打开",
+      "scope": "W09 学习词对并限制复述中的 R05 原文链接可打开；不代表学生已通读论文或核实全部论断。",
+      "agent_observed_browser": false
+    },
+    "teaching_results_display": {
+      "status": "passed_from_student_screenshot",
+      "date": "2026-12-13",
+      "source_image": "evaluation/acceptance/teaching-page.student.png",
+      "source_sha256": "1be7650741469a2a5a0d1debf724667b6df071967ea098a1b35905197b160217",
+      "visible_case_ids": [
+        "K03",
+        "K04",
+        "K05",
+        "K10",
+        "K01",
+        "R03"
+      ],
+      "visible_reply_controls": 20,
+      "counts_by_case": {
+        "K03": 4,
+        "K04": 3,
+        "K05": 4,
+        "K10": 3,
+        "K01": 3,
+        "R03": 3
+      },
+      "raw_reply_expansion_verified": false,
+      "formal_v1_v2_page_verified_by_this_image": false,
+      "note": "截图显示页面、版本、日志与折叠入口；回答处于折叠状态。含截图工具浮层，未修改原图。"
+    },
+    "server_export_reconciliation": {
+      "status": "passed_from_student_provided_server_export",
+      "date": "2026-12-13",
+      "source_sha256": "d3347ed13c20999cd73cab23cbd2a4a364031e0d00b988e4ef16adaad659e44e",
+      "formal_rows_matched": 30,
+      "teaching_dev_rows_matched": 20,
+      "report": "evaluation/reviews/server-log-reconciliation_2026-12-13.json",
+      "source_and_formal_files_modified": false
+    }
+  }
+}

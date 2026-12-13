@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "date": "2026-12-13",
+  "test_id": "K04",
+  "version": "v2",
+  "log_id": 3348,
+  "decision_source": "student_chat_choice",
+  "student_choice": "保留答对，备注教学局限（建议）",
+  "final_label": "correct",
+  "teaching_note": "手机号分段不足以单独证明心理组块，结尾的一次回忆判定偏强；整段仍区分视觉分段和习得联系，并补充预学词对。",
+  "formal_csv_changed": false,
+  "server_label_changed": false,
+  "server_note_changed": false
+}
