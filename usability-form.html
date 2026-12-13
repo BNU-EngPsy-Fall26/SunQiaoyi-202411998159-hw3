@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>同学试用与问卷 · 学习助手</title>
+  <link rel="icon" href="./assets/paw.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./usability-form.css">
+</head>
+<body>
+<header class="survey-header"><a class="brand" href="./index.html" target="study-window" rel="noopener"><img src="./assets/paw.svg" width="42" height="42" alt=""><span class="brand-name">学习助手<small>同学试用与问卷</small></span></a><span>匿名填写 · 约 8—10 分钟</span></header>
+<main class="survey-wrap">
+  <div id="storage-warning" class="notice error" role="alert" hidden></div>
+  <div id="feedback" class="notice" role="status" hidden></div>
+  <section id="entry">
+    <p class="eyebrow">A little feedback helps</p><h1>先试一试，<br>再告诉我你的感受。</h1>
+    <p class="intro-copy">请评价你实际使用的学习助手。你可以如实记录困难、失败和不满意，不用照顾作者的分数。请独立填写，填完前先不和其他同学讨论。</p>
+    <form id="survey-form">
+      <nav class="survey-steps" aria-label="填写进度"><span data-step="0">1 试用前</span><span data-step="1">2 三个任务</span><span data-step="2">3 使用感受</span></nav>
+      <section class="survey-panel" data-panel="0">
+        <h2>欢迎参加这次试用</h2>
+        <p>参与自愿，你可以随时退出。不收集姓名、学号和联系方式。匿名任务记录及问卷可能随课程作业提交或公开，请勿填写可识别个人的信息。</p>
+        <p>问卷仅保存在本机浏览器，作者之后导出文件。使用学习对话时，问题与模型回答会发送至课程服务器，用于作业评估。请勿在聊天中输入个人信息。</p>
+        <div class="survey-grid">
+          <div><label for="participant_id">匿名编号</label><select id="participant_id" name="participant_id" required><option value="">请选择</option><option>P01</option><option>P02</option><option>P03</option><option>P04</option><option>P05</option><option>P06</option><option>P07</option><option>P08</option><option>P09</option><option>P10</option></select></div>
+          <div><label for="background">工程心理学学习经历</label><select id="background" name="background" required><option value="">请选择</option><option>本科生，第一次学习工程心理学</option><option>本科生，已有部分课程基础</option><option>本科生，尚未系统学过本课程</option><option>其他背景</option></select></div>
+          <div><label for="device">实际使用设备</label><select id="device" name="device" required><option value="">请选择</option><option>作者的电脑</option><option>自己的电脑</option><option>手机或平板</option><option>其他设备</option></select></div>
+        </div>
+        <label class="check consent"><input type="checkbox" name="consent" required><span>我已了解上述说明，自愿参加，同意匿名记录用于课程作业。我是作业作者以外的实际试用者。</span></label>
+      </section>
+      <section class="survey-panel" data-panel="1" hidden>
+        <h2>请亲自完成三个任务</h2><p class="muted">任务页面会在另一个标签页打开。操作后回到这里记录实际情况。需要帮助或服务出错都照实填写。</p>
+        <article class="task-card"><h3>任务一 · 理解一个陌生概念</h3><p>利用网站的知识内容，弄清工作记忆与短时记忆的主要区别。用自己的一句话说明区别，并指出依据在哪里。</p><a class="btn" href="./library.html" target="study-window" rel="noopener">打开知识与出处</a><div id="task-fields-1"></div><label for="task1_answer">你的一句话解释及找到的位置</label><textarea id="task1_answer" name="task1_answer" maxlength="1200" required placeholder="请写自己的理解。未找到也可以如实说明。"></textarea></article>
+        <article class="task-card"><h3>任务二 · 找到一项经典研究</h3><p>找到 Baddeley 与 Hitch 的数字保持与推理双任务研究。说明研究比较了哪些指标、课堂概括的结果是什么，并打开一处支持这些内容的出处。</p><a class="btn" href="./library.html" target="study-window" rel="noopener">打开知识与出处</a><div id="task-fields-2"></div><label for="task2_answer">你找到的指标、结果与出处</label><textarea id="task2_answer" name="task2_answer" maxlength="1600" required placeholder="记录实际找到的内容。没找到的部分请说明。"></textarea></article>
+        <article class="task-card"><h3>任务三 · 分析一个生活问题</h3><p>进入学习对话，点击“新对话”，发送下面的问题一次。读完后，找出两项改进，并检查回答是否擅自假定编号一定很长或毫无意义。</p><blockquote id="task3-prompt">报名系统上一页显示编号，下一页才让人填写，我经常要翻回去看。请用工作记忆解释可能的负担，提出两项具体界面改进，并说明还需要了解什么信息。</blockquote><div class="toolbar"><button type="button" id="copy-prompt" class="btn">复制问题</button><a class="btn primary" href="./chat.html" target="study-window" rel="noopener">打开学习对话</a></div><p class="small">每人先只发送这一次问题，避免耗尽课程调用额度。问卷本身不会调用模型。</p><div id="task-fields-3"></div><label for="task3_answer">两项改进与对回答的判断</label><textarea id="task3_answer" name="task3_answer" maxlength="1600" required placeholder="记录你实际读到的内容和判断。服务失败可直接说明。"></textarea><label for="log_id">回答下方的课程日志编号（选填）</label><input id="log_id" name="log_id" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="20" placeholder="只填数字，不填下载密钥"></article>
+      </section>
+      <section class="survey-panel" data-panel="2" hidden>
+        <h2>请按刚才的使用体验作答</h2><p>以下“系统”指学习助手网站。每题独立选择，无默认选项。1 非常不同意，2 不同意，3 中立，4 同意，5 非常同意。</p><div id="sus-items"></div>
+        <fieldset class="rating"><legend>整体信任评分</legend><p>完成三个任务后，你对这个助手作为课程学习辅助工具的整体信任程度是多少？</p><div id="trust-options" class="scale"></div><p class="small">自编单题，单独记录，不计入 SUS。</p></fieldset>
+        <label for="difficulty">使用时最困扰的一处是什么？</label><textarea id="difficulty" name="difficulty" maxlength="2000" required placeholder="没有明显问题可以写“没有”。"></textarea>
+        <label for="improvement">你最希望优先修改什么？</label><textarea id="improvement" name="improvement" maxlength="2000" required placeholder="没有建议可以写“暂无”。"></textarea>
+        <p class="small">SUS 为 Brooke（1996）十题的中文工作译本，未验证本项目的中英文测量等效性。<a href="https://germanupa.de/sites/default/files/2021-12/brooke1996sus.pdf" target="_blank" rel="noopener">查看量表来源</a></p>
+      </section>
+      <div class="survey-actions"><button class="btn" type="button" id="back" hidden>上一步</button><span id="draft-status" class="small" role="status"></span><button class="btn primary" type="button" id="next">开始三个任务</button><button class="btn primary" type="submit" id="save" hidden>保存这份问卷</button></div>
+    </form>
+  </section>
+  <section id="saved" class="survey-panel saved-view" hidden><img src="./assets/paw.svg" width="64" height="64" alt=""><h1>谢谢，已经保存。</h1><p id="saved-copy"></p><p>可以把电脑交回作者。下一位请使用新的匿名编号，独立填写。</p><div class="toolbar"><button id="next-person" type="button" class="btn primary">下一位同学填写</button><button id="backup-now" type="button" class="btn">下载当前数据备份</button></div></section>
+  <details id="organizer" class="survey-panel organizer"><summary>作者使用 · 已收记录与导出</summary><p>请在参与者填写后查看汇总。人数仅表示已保存份数，任务成功情况以原始记录和实际观察为准。</p><div id="record-summary"></div><div class="toolbar"><button type="button" id="export-json" class="btn primary">导出完整 JSON</button><button type="button" id="export-csv" class="btn">导出汇总 CSV</button></div><p class="small">建议两种文件都保存。JSON 保留匿名原始选项、任务记录和时间，CSV 便于查看和计算。刷新后请继续使用同一浏览器、同一页面地址；换浏览器、移动文件或清理浏览器数据可能找不到本机记录。</p><p class="small">SUS 奇数题按选项减 1、偶数题按 5 减选项，相加乘 2.5，范围 0–100。它不表示百分比，信任评分也不能当作回答准确率。</p></details>
+</main>
+<script src="./usability-form.js"></script>
+</body></html>
