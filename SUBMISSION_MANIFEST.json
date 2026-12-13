@@ -8,7 +8,7 @@
   },
   "teaching_dev_rows": 20,
   "usability_status": "尚未回收参与者数据",
-  "publication_status": "本地整理完成，远程发布尚未验证",
+  "publication_status": "已上传指定课程组织仓库，文件指纹已核对",
   "credential_pattern_scan": "passed",
   "files": [
     {
@@ -80,6 +80,11 @@
       "path": "core.js",
       "bytes": 9921,
       "sha256": "937ded259e617b447bb00b35367a0b37b27c674e3ffcd737dbd6d83a94dfb934"
+    },
+    {
+      "path": "docs/GitHub_Pages发布核对.md",
+      "bytes": 999,
+      "sha256": "9a809aa77313d4c864d3929069e2a64c0244461cf8069b28f1f4bab4bb5f10ca"
     },
     {
       "path": "docs/K04_评分复核_待学生决定.md",
@@ -583,8 +588,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 26736,
-      "sha256": "a716a93f5640b92697369d0289b4152dd5513d5f4058b23058a9f10d1064bc61"
+      "bytes": 26923,
+      "sha256": "9f3465a8c572f24db8faf1872d429e9482afa9671f841960a2c7f4a4442eed8f"
     },
     {
       "path": "results-data.js",
@@ -732,6 +737,6 @@
       "sha256": "de67ab5fa1d81f355d91e206d2c23fdea247a1bc2434e103b2886f1ee4dd8aee"
     }
   ],
-  "pages_url": "https://BNU-EngPsy-Fall26.github.io/SunQiaoyi-202411998159-hw3/",
-  "pages_status": "待部署验证"
+  "pages_url": "https://bnu-engpsy-fall26.github.io/SunQiaoyi-202411998159-hw3/",
+  "pages_status": "已部署，公开资源 HTTP 200 且内容匹配"
 }
